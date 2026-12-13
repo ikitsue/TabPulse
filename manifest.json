@@ -3,6 +3,11 @@
   "name": "TabPulse",
   "version": "1.0.1",
   "description": "Track your browsing statistics - Simple and lightweight",
+  "icons": {
+    "16": "images/icon16.png",
+    "48": "images/icon48.png",
+    "128": "images/icon128.png"
+  },
   
   "permissions": [
     "tabs",
