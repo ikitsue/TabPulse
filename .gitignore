@@ -4,7 +4,3 @@ dist/
 build/
 *.log
 .DS_Store
-
-# Dossier d'images optionnel (dossier temporaire)
-images/
-!images/README.md
